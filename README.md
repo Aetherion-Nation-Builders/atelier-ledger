@@ -127,11 +127,15 @@ directives, e.g. `RUST_LOG=debug` or `RUST_LOG=warn,gridcraft_engine=debug` (a t
 matches a prefix: `gridcraft*=debug`). Runs with `GRIDCRAFT_NO_PREFS` set (no saved settings)
 log to standard error only.
 
+The `nightly-v1` channel keeps all of that in its own profile instead, which the Launcher names
+(`--launch-profile nightly-v1 --profile-root <dir>`); a nightly build refuses to start without one,
+so a Nightly run never touches the stable app's settings, prefs or logs.
+
 ## For agents: MCP, CLI and the control channel
 
 ```sh
-claude mcp add gridcraft -- gridcraft-cli mcp                 # headless MCP server
-gridcraft-cli mcp --connect 7979                               # MCP bridged to a running window
+gridcraft-cli mcp                                              # MCP server: the open window while AI agents are on
+gridcraft-cli mcp --headless                                   # MCP server without a window
 gridcraft-cli eval '=XLOOKUP("b",{"a","b"},{1,2})'             # → 2
 gridcraft-cli run --sample budget --cmd 'home.bold={"range":"B4:F4"}' --out budget.xlsx
 gridcraft-cli cat budget.xlsx --range B4:F15                   # aligned text table
