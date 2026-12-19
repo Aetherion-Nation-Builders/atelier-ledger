@@ -1,0 +1,56 @@
+{
+  "title": "Atelier Ledger nightly icons (deepened ledger sheet)",
+  "author": "Atelier Ledger contributors (Aetherion Nation)",
+  "license": "MIT OR Apache-2.0",
+  "inputs": [
+    {
+      "path": "assets/app-icon/gridcraft-nightly.svg",
+      "sha256": "327a39328ff71d35fca041d7c7093a062748172c3084ad79b8489de76198e9d2",
+      "purpose": "vector master for every frame"
+    },
+    {
+      "path": "assets/app-icon/gridcraft.svg",
+      "sha256": "3b10af733e73967dea5db414ca78eab15bc91cb2c0fe9ae1574d03a2963a6f6c",
+      "purpose": "stable artwork this is derived from"
+    }
+  ],
+  "method": {
+    "kind": "vector render of the Atelier Ledger artwork with only its ochre ledger sheet deepened",
+    "stable_sheet": "#d9a441",
+    "nightly_sheet": "#a06a1c",
+    "unchanged": "volcanic black #141210, ivory #efe6d2, every shape and stroke width, and the 824/1024 Mac padding",
+    "sizes": "each frame rendered at its own size, never upscaled",
+    "renderer": "rsvg-convert (librsvg), through the resvg command-line shape",
+    "generator": "packaging/nightly-icons.py"
+  },
+  "outputs": {
+    "gridcraft-nightly.png": "c1e0b0cd60f799da0e05c066dc08c653cbcc7d7390ca34c67f9661a37ed3340f",
+    "gridcraft-nightly-1024.png": "698c488163a526adb1bf158d8b22fba5b3467e80f7f60407e36f0b087d238345",
+    "gridcraft-nightly.ico": "801ac00dbe6cd1a52da1c63d1d1761a689a58e7bb7f53eb0fed20383370dd228",
+    "gridcraft-nightly.icns": "00bdd95b40ab0cf0de14fa9d1abd2378f6cce8fd5fd5ea5f6e60e5550b2f3bd2"
+  },
+  "ico_frame_sizes": [
+    16,
+    20,
+    24,
+    32,
+    40,
+    48,
+    64,
+    128,
+    256
+  ],
+  "icns_png_slots": {
+    "icp4": 16,
+    "icp5": 32,
+    "ic11": 32,
+    "icp6": 64,
+    "ic12": 64,
+    "ic07": 128,
+    "ic08": 256,
+    "ic13": 256,
+    "ic09": 512,
+    "ic14": 512,
+    "ic10": 1024
+  }
+}
