@@ -59,7 +59,7 @@ jobs:
           ref: abb83316d96aa59c1cf64784289e378fe9fa5695
           path: craft-fonts
       - name: Build in a FreeBSD VM
-        uses: vmactions/freebsd-vm@v1.6.0
+        uses: vmactions/freebsd-vm@v1.6.1
         with:
           release: "14.3"
           usesh: true
