@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Atelier Ledger Nightly (nightly-v1) icon: the stable Atelier Ledger artwork (gridcraft.svg)
+       with only its ochre ledger sheet deepened to a dusk bronze. Every shape, the volcanic black
+       #141210 and the ivory sun #efe6d2 are unchanged; no badge or letter, so the channel reads
+       from the app and the Launcher in text. Stable sheet #d9a441, nightly sheet #a06a1c. -->
+  <rect width="512" height="512" rx="112" fill="#141210"/>
+  <circle cx="256" cy="196" r="126" fill="#efe6d2"/>
+  <rect x="116" y="236" width="280" height="220" rx="24" fill="#141210"/>
+  <rect x="132" y="252" width="248" height="188" rx="12" fill="#a06a1c"/>
+  <rect x="146" y="266" width="220" height="34" rx="6" fill="#141210"/>
+  <path d="M198 286 V426" stroke="#141210" stroke-width="9"/><path d="M264 286 V426" stroke="#141210" stroke-width="9"/><path d="M330 286 V426" stroke="#141210" stroke-width="9"/><path d="M146 330 H366" stroke="#141210" stroke-width="9"/><path d="M146 372 H366" stroke="#141210" stroke-width="9"/><path d="M146 412 H366" stroke="#141210" stroke-width="9"/>
+</svg>
